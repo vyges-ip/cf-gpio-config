@@ -1,0 +1,15 @@
+schema_version: "vyges-upstream-v1"
+upstream:
+  type: "standalone"
+  repo: https://github.com/chipfoundry/CF_gpio_config
+  branch: main
+  commit: a8a225255573c0c20dd782916001a0d1b5759b61
+  extracted_at: "2026-05-20T21:41:53Z"
+license:
+  spdx: Apache-2.0
+  file: LICENSE
+metadata_locked: false
+notes: |
+  Helper IP for ChipFoundry OpenFrame harness pad configuration.
+  Directly used by Vyges OpenFrame V0.0 plan (see soc-generator
+  docs/socs/openframe/edge-sensor-pico-on-openframe-plan.md §7.1).
